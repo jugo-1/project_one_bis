@@ -1,1 +1,1 @@
-hunspell-kk
+RJgA
