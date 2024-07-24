@@ -1,1 +1,1 @@
-cpythonique
+hunspell-kk
