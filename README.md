@@ -1,2 +1,1 @@
-It is fun chatting with you!
-:gift_heart:
+CjPso9G
