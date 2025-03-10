@@ -1,2 +1,1 @@
-2032-06-27
-PRACTICE-100
+dl-rnd-template
