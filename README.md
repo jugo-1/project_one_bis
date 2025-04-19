@@ -1,2 +1,1 @@
-Great seeing you.
-mozno
+UPGRADEEquipment
