@@ -1,1 +1,1 @@
-2035-05-31
+VUEJS-SHOPPinglist-app
