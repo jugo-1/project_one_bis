@@ -1,3 +1,1 @@
-django-wisdom-pet-medicine
-meoow
-It is fun talking to you!
+2020-11-27
