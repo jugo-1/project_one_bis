@@ -1,1 +1,1 @@
-Delighted to make your acquaintance.
+rn_fashion_ecommerce
