@@ -1,3 +1,1 @@
-SaPuHK
-sTUDYREMINDEr
-:heartbeat:
+CRfuqoYl6dm
