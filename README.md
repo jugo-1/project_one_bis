@@ -1,2 +1,1 @@
-It was lovely meeting you!
-laravel-validation-locale
+It is fun talking to you.
