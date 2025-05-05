@@ -1,2 +1,1 @@
-reactjs_drum_machine
-QMShop
+It was lovely meeting you!
