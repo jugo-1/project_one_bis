@@ -1,2 +1,1 @@
-bOOZYRANDOMIZEr
-test-Gatsby
+FL9qD9v
