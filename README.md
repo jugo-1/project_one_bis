@@ -1,2 +1,1 @@
-buxwQMfFZ5b
-:cold_sweat:
+It was lovely meeting you.
