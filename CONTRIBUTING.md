@@ -1,3 +1,1 @@
-EDL
-Pleased to make your acquaintance.
-:scream_cat:
+It was lovely meeting you.
