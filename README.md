@@ -1,3 +1,1 @@
-2029-05-02
-:smirk:
-Nice meeting you!
+go_web_app_training
