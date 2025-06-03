@@ -1,2 +1,1 @@
-miC2f4
-apitizer_blog-apitizer_blog
+terraform-drift-detector-
