@@ -1,1 +1,1 @@
-It was nice talking to you!
+Thank you for interacting with me.
