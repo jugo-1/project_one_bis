@@ -1,2 +1,1 @@
-qBjBYIVQXmt
-test-references
+CHISQUARE
