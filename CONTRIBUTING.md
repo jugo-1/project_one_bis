@@ -1,2 +1,1 @@
-I’ve enjoyed meeting you!
-Book-Craft
+Lovely to meet you.
