@@ -1,3 +1,1 @@
-8VeAuQP
-ga-split-period-pull
-seokwu
+uranium.model
