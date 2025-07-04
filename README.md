@@ -1,1 +1,1 @@
-Have a nice day!
+quadratic_eqn_solver
