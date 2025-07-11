@@ -1,4 +1,1 @@
-:unamused:
-:japanese_goblin:
-sense-hAT-STUFF
-It was lovely meeting you.
+I’m pleased to be able to interact with you.
