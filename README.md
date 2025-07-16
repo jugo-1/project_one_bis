@@ -1,1 +1,1 @@
-stripe-subscription
+ds_magalu
