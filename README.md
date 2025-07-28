@@ -1,2 +1,0 @@
-basic-project-template
-:satisfied:
