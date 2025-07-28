@@ -1,1 +1,2 @@
 basic-project-template
+:satisfied:
