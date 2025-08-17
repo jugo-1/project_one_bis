@@ -1,2 +1,1 @@
-LGupxai
-:boom:
+simple-frontend
