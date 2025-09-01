@@ -1,1 +1,1 @@
-ijamii-global
+cartoonify_bot
