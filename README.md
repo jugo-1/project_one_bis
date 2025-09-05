@@ -1,2 +1,0 @@
-DbmgC
-:yellow_heart:
