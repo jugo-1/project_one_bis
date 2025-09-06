@@ -1,3 +1,1 @@
-Good to meet you!
-fLV-READEr
-Thanks for getting in touch!
+It’s lovely to meet you!
