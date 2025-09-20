@@ -1,2 +1,1 @@
-It’s a pleasure to meet you.
-blOG2
+It’s very nice to meet you.
